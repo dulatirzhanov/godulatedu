@@ -310,13 +310,13 @@
     "created_at": "2026-12-12T17:00:00.000Z"
   },
   "check-ig": {
-    "destination_url": "https://dulatedu.com/tools/kz/readiness-check.html",
+    "destination_url": "https://dulatedu.com/tools/ru/readiness-check.html",
     "utm_source": "instagram",
     "utm_medium": "bio",
     "utm_campaign": "readiness_check",
     "utm_term": "",
     "utm_content": "",
-    "final_url": "https://dulatedu.com/tools/kz/readiness-check.html?utm_source=instagram&utm_medium=bio&utm_campaign=readiness_check",
+    "final_url": "https://dulatedu.com/tools/ru/readiness-check.html?utm_source=instagram&utm_medium=bio&utm_campaign=readiness_check",
     "created_at": "2026-12-12T17:00:00.000Z"
   },
   "check-li": {
@@ -370,23 +370,23 @@
     "created_at": "2026-12-12T18:00:00.000Z"
   },
   "cases-ig": {
-    "destination_url": "https://dulatedu.com/sim/kz/",
+    "destination_url": "https://dulatedu.com/sim/ru/",
     "utm_source": "instagram",
     "utm_medium": "bio",
     "utm_campaign": "case_library",
     "utm_term": "",
     "utm_content": "",
-    "final_url": "https://dulatedu.com/sim/kz/?utm_source=instagram&utm_medium=bio&utm_campaign=case_library",
+    "final_url": "https://dulatedu.com/sim/ru/?utm_source=instagram&utm_medium=bio&utm_campaign=case_library",
     "created_at": "2026-12-12T18:00:00.000Z"
   },
   "check-ig-story": {
-    "destination_url": "https://dulatedu.com/tools/kz/readiness-check.html",
+    "destination_url": "https://dulatedu.com/tools/ru/readiness-check.html",
     "utm_source": "instagram",
     "utm_medium": "story",
     "utm_campaign": "readiness_check",
     "utm_term": "",
     "utm_content": "",
-    "final_url": "https://dulatedu.com/tools/kz/readiness-check.html?utm_source=instagram&utm_medium=story&utm_campaign=readiness_check",
+    "final_url": "https://dulatedu.com/tools/ru/readiness-check.html?utm_source=instagram&utm_medium=story&utm_campaign=readiness_check",
     "created_at": "2026-12-12T18:00:00.000Z"
   },
   "call-ig": {
