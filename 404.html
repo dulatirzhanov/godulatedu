@@ -1,132 +1,102 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
 <head>
-  <meta charset="utf-8">
-  <title>Redirecting…</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-
-  <style>
-    :root { color-scheme: light dark }
-
-    /* базовая структура */
-    body {
-      font-family: Arial, sans-serif;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      height: 100vh;
-      margin: 0;
-      background: #fff;
-      color: #333;
-    }
-
-    /* карточка */
-    .card {
-      background: #fff;
-      border-radius: 16px;
-      box-shadow: 0 12px 40px rgba(0,0,0,.25);
-      padding: 24px 20px;
-      max-width: 420px;
-      width: calc(100vw - 40px);
-      text-align: center;
-    }
-
-    /* заголовок и текст меньшего размера */
-    h1 {
-      margin: 0 0 6px;
-      font-size: 1rem;
-      font-weight: bold;
-    }
-
-    p {
-      margin: 0 0 14px;
-      color: #666;
-      font-size: 0.9rem;
-      line-height: 1.4;
-    }
-
-    /* кнопка в стиле твоего сайта */
-    .cta-post {
-      display: inline-block;
-      padding: 10px 16px;
-      border-radius: 12px;
-      font-weight: bold;
-      text-decoration: none;
-      font-size: 0.9rem;
-      background: rgba(10,102,194,0.06);
-      color: #0a66c2;
-      border: 1px solid rgba(10,102,194,0.25);
-      transition: background .15s ease, border-color .15s ease;
-    }
-
-    .cta-post:hover {
-      background: rgba(10,102,194,0.1);
-      border-color: rgba(10,102,194,0.35);
-    }
-
-    /* тёмная тема */
-    @media (prefers-color-scheme: dark) {
-      body { background: #111; color: #ddd; }
-      p { color: #bbb; }
-      .card {
-        background: #1a1a1a;
-        box-shadow: 0 12px 40px rgba(0,0,0,.6);
-      }
-      .cta-post {
-        background: rgba(207,224,255,0.06);
-        color: #cfe0ff;
-        border: 1px solid rgba(207,224,255,0.22);
-      }
-      .cta-post:hover {
-        background: rgba(207,224,255,0.12);
-        border-color: rgba(207,224,255,0.32);
-      }
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>go.dulatedu.com</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1c1a1b" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="https://dulatedu.com/favicon.ico" sizes="any">
+<style>
+@font-face{font-family:"Source Serif 4";font-style:italic;font-weight:200 900;font-display:swap;src:url("https://dulatedu.com/fonts/source-serif-4-cyrillic-ext-italic.woff2") format("woff2");unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F}
+@font-face{font-family:"Source Serif 4";font-style:italic;font-weight:200 900;font-display:swap;src:url("https://dulatedu.com/fonts/source-serif-4-cyrillic-italic.woff2") format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"Source Serif 4";font-style:italic;font-weight:200 900;font-display:swap;src:url("https://dulatedu.com/fonts/source-serif-4-latin-italic.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+2000-206F,U+20AC,U+2122,U+2212}
+:root{--paper:#fff;--ink:#231f20;--ink-2:#3d393a;--muted:#6b6566;--rule:#dcd8d2;--red:#b33333;--red-ink:#9e2a2a;color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root{--paper:#1c1a1b;--ink:#e0dbd4;--ink-2:#cdc7bf;--muted:#b0a79c;--rule:#463f40;--red:#d96e64;--red-ink:#ea928a}}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;background:var(--paper);color:var(--ink-2);display:flex;align-items:center;justify-content:center;padding:24px;font-family:"PT Sans",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+.go{width:100%;max-width:560px;border-top:1px solid var(--ink);padding-top:20px}
+.brand{margin:0 0 28px;font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--red-ink)}
+.line{margin:0 0 10px;font-family:"Source Serif 4","PT Serif",Georgia,"Times New Roman",serif;font-style:italic;font-size:19px;line-height:1.45;color:var(--muted)}
+.title{margin:0 0 26px;font-family:"Source Serif 4","PT Serif",Georgia,"Times New Roman",serif;font-style:italic;font-weight:400;font-size:clamp(24px,5.4vw,34px);line-height:1.22;color:var(--ink);overflow-wrap:anywhere}
+.bar{height:2px;background:var(--rule);overflow:hidden}
+.bar span{display:block;height:100%;width:100%;background:var(--red);transform-origin:left;transform:scaleX(0);animation:fill .9s cubic-bezier(.2,.7,.3,1) forwards}
+@keyframes fill{to{transform:scaleX(1)}}
+.fallback{margin:18px 0 0;font-size:15px;line-height:1.4;color:var(--muted);opacity:0;transition:opacity .3s}
+.slow .fallback,.fallback:focus-within{opacity:1}
+.fallback a{color:var(--red-ink);text-underline-offset:3px}
+.host{display:block;margin-top:4px;font-size:13px}
+@media (prefers-reduced-motion:reduce){.bar span{animation:none;transform:none}.fallback{transition:none}}
+</style>
 </head>
 <body>
-  <div class="card">
-    <h1 id="status">Checking short link…</h1>
-    <p id="message"></p>
-    <a id="homeBtn" class="cta-post" href="/" style="display:none" rel="noopener">Go to Home</a>
-  </div>
+<!-- Запасной путь. Обычно у каждой ссылки есть своя страница <slug>.html (tools/shortlink/build.js).
+     Сюда попадают адреса без такой страницы: ссылка со слешем на конце, другой регистр букв
+     или ссылка, для которой страницу еще не собрали. Тогда ищем ее в data/mapping.json. -->
+<main class="go">
+<p class="brand">dulatedu.com</p>
+<p class="line" id="line">Открываю страницу</p>
+<h1 class="title" id="title">go.dulatedu.com</h1>
+<div class="bar" aria-hidden="true" id="bar"><span></span></div>
+<p class="fallback" id="fallback"><a href="https://dulatedu.com/" id="home">dulatedu.com</a></p>
+</main>
+<script>
+(function () {
+  var ID = "G-P430YKCERB";
+  var lineEl = document.getElementById("line"), titleEl = document.getElementById("title");
+  var barEl = document.getElementById("bar"), fallbackEl = document.getElementById("fallback"), homeEl = document.getElementById("home");
+  var slug = decodeURIComponent(location.pathname).replace(/^\/+|\/+$/g, "").replace(/\.html$/i, "");
 
-  <script>
-    (function () {
-      const statusEl = document.getElementById('status');
-      const messageEl = document.getElementById('message');
-      const homeBtn = document.getElementById('homeBtn');
-      const slug = window.location.pathname.replace(/^\/+/, '').replace(/\/+$/, '');
+  function notFound() {
+    document.documentElement.lang = "ru";
+    lineEl.textContent = "Ссылка не найдена. Link not found.";
+    titleEl.textContent = slug ? "go.dulatedu.com/" + slug : "go.dulatedu.com";
+    barEl.style.display = "none";
+    homeEl.textContent = "Перейти на dulatedu.com";
+    fallbackEl.style.opacity = "1";
+  }
 
-      if (!slug) {
-        statusEl.textContent = 'Unknown short code.';
-        messageEl.textContent = 'No short code was provided.';
-        homeBtn.style.display = 'inline-block';
-        return;
+  function go(to, entry, key) {
+    var done = false;
+    function leave() { if (done) return; done = true; location.replace(to); }
+    homeEl.href = to;
+    homeEl.textContent = "Если страница не открылась, нажмите сюда";
+    setTimeout(function () { fallbackEl.style.opacity = "1"; }, 1600);
+    try {
+      var utm = {};
+      ["utm_source", "utm_medium", "utm_campaign", "utm_term", "utm_content"].forEach(function (k) { if (entry[k]) utm[k] = entry[k]; });
+      var q = new URLSearchParams(utm).toString();
+      var host = ""; try { host = new URL(entry.destination_url || to).hostname; } catch (e) {}
+      window.dataLayer = window.dataLayer || [];
+      var gtag = window.gtag = function () { window.dataLayer.push(arguments); };
+      gtag("js", new Date());
+      gtag("config", ID, { send_page_view: false, page_location: "https://go.dulatedu.com/" + key + (q ? "?" + q : "") });
+      gtag("event", "short_link_open", { link_slug: key, link_url: entry.destination_url || to, link_domain: host, transport_type: "beacon", event_callback: leave, event_timeout: 600 });
+      var s = document.createElement("script");
+      s.async = true; s.src = "https://www.googletagmanager.com/gtag/js?id=" + ID; s.onerror = leave;
+      document.head.appendChild(s);
+    } catch (e) { leave(); }
+    setTimeout(leave, 800);
+  }
+
+  if (!slug || /[\/]/.test(slug)) { notFound(); return; }
+  fetch("/data/mapping.json", { cache: "no-store" })
+    .then(function (r) { if (!r.ok) throw new Error(); return r.json(); })
+    .then(function (map) {
+      var key = map[slug] ? slug : null;
+      if (!key) {
+        var low = slug.toLowerCase();
+        var hits = Object.keys(map).filter(function (k) { return k.toLowerCase() === low; });
+        if (hits.length === 1) key = hits[0];
       }
-
-      fetch('/data/mapping.json', { cache: 'no-store' })
-        .then(r => {
-          if (!r.ok) throw new Error('Unable to load mapping.');
-          return r.json();
-        })
-        .then(mapping => {
-          if (mapping && mapping[slug] && mapping[slug].final_url) {
-            statusEl.textContent = 'Redirecting…';
-            messageEl.textContent = 'Sending you to your destination.';
-            window.location.replace(mapping[slug].final_url);
-          } else {
-            statusEl.textContent = 'Unknown short code.';
-            messageEl.textContent = 'We could not find a destination for "' + slug + '".';
-            homeBtn.style.display = 'inline-block';
-          }
-        })
-        .catch(err => {
-          statusEl.textContent = 'Redirect failed.';
-          messageEl.textContent = err.message;
-          homeBtn.style.display = 'inline-block';
-        });
-    })();
-  </script>
+      var entry = key && map[key];
+      if (!entry || !/^https?:\/\//i.test(entry.final_url || "")) { notFound(); return; }
+      go(entry.final_url, entry, key);
+    })
+    .catch(notFound);
+})();
+</script>
 </body>
 </html>
