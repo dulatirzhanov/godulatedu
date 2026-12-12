@@ -358,5 +358,243 @@
     "utm_content": "",
     "final_url": "https://dulatedu.com/tools/kz/readiness-check.html?utm_source=email&utm_medium=outreach&utm_campaign=readiness_check",
     "created_at": "2026-12-12T17:00:00.000Z"
+  },
+  "ig": {
+    "destination_url": "https://dulatedu.com/ru/",
+    "utm_source": "instagram",
+    "utm_medium": "bio",
+    "utm_campaign": "profile",
+    "utm_term": "",
+    "utm_content": "",
+    "final_url": "https://dulatedu.com/ru/?utm_source=instagram&utm_medium=bio&utm_campaign=profile",
+    "created_at": "2026-12-12T18:00:00.000Z"
+  },
+  "cases-ig": {
+    "destination_url": "https://dulatedu.com/sim/kz/",
+    "utm_source": "instagram",
+    "utm_medium": "bio",
+    "utm_campaign": "case_library",
+    "utm_term": "",
+    "utm_content": "",
+    "final_url": "https://dulatedu.com/sim/kz/?utm_source=instagram&utm_medium=bio&utm_campaign=case_library",
+    "created_at": "2026-12-12T18:00:00.000Z"
+  },
+  "check-ig-story": {
+    "destination_url": "https://dulatedu.com/tools/kz/readiness-check.html",
+    "utm_source": "instagram",
+    "utm_medium": "story",
+    "utm_campaign": "readiness_check",
+    "utm_term": "",
+    "utm_content": "",
+    "final_url": "https://dulatedu.com/tools/kz/readiness-check.html?utm_source=instagram&utm_medium=story&utm_campaign=readiness_check",
+    "created_at": "2026-12-12T18:00:00.000Z"
+  },
+  "call-ig": {
+    "destination_url": "https://calendly.com/dulat/consultations",
+    "utm_source": "instagram",
+    "utm_medium": "dm",
+    "utm_campaign": "consultation",
+    "utm_term": "",
+    "utm_content": "",
+    "final_url": "https://calendly.com/dulat/consultations?utm_source=instagram&utm_medium=dm&utm_campaign=consultation",
+    "created_at": "2026-12-12T18:00:00.000Z",
+    "title": "Выбрать время для разговора | Дулат Иржанов",
+    "description": "Первый разговор бесплатный. Выберите удобное время в календаре.",
+    "lang": "ru"
+  },
+  "li": {
+    "destination_url": "https://dulatedu.com/",
+    "utm_source": "linkedin",
+    "utm_medium": "profile",
+    "utm_campaign": "profile",
+    "utm_term": "",
+    "utm_content": "",
+    "final_url": "https://dulatedu.com/?utm_source=linkedin&utm_medium=profile&utm_campaign=profile",
+    "created_at": "2026-12-12T18:00:00.000Z"
+  },
+  "cases-li": {
+    "destination_url": "https://dulatedu.com/sim/",
+    "utm_source": "linkedin",
+    "utm_medium": "featured",
+    "utm_campaign": "case_library",
+    "utm_term": "",
+    "utm_content": "",
+    "final_url": "https://dulatedu.com/sim/?utm_source=linkedin&utm_medium=featured&utm_campaign=case_library",
+    "created_at": "2026-12-12T18:00:00.000Z"
+  },
+  "check-li-post": {
+    "destination_url": "https://dulatedu.com/tools/en/readiness-check.html",
+    "utm_source": "linkedin",
+    "utm_medium": "post",
+    "utm_campaign": "readiness_check",
+    "utm_term": "",
+    "utm_content": "",
+    "final_url": "https://dulatedu.com/tools/en/readiness-check.html?utm_source=linkedin&utm_medium=post&utm_campaign=readiness_check",
+    "created_at": "2026-12-12T18:00:00.000Z"
+  },
+  "call-li": {
+    "destination_url": "https://calendly.com/dulat/consultations",
+    "utm_source": "linkedin",
+    "utm_medium": "dm",
+    "utm_campaign": "consultation",
+    "utm_term": "",
+    "utm_content": "",
+    "final_url": "https://calendly.com/dulat/consultations?utm_source=linkedin&utm_medium=dm&utm_campaign=consultation",
+    "created_at": "2026-12-12T18:00:00.000Z",
+    "title": "Book a first conversation | Dulat Irzhanov",
+    "description": "The first conversation is free. Pick a time that suits you.",
+    "lang": "en"
+  },
+  "tg": {
+    "destination_url": "https://dulatedu.com/ru/",
+    "utm_source": "telegram",
+    "utm_medium": "bio",
+    "utm_campaign": "profile",
+    "utm_term": "",
+    "utm_content": "",
+    "final_url": "https://dulatedu.com/ru/?utm_source=telegram&utm_medium=bio&utm_campaign=profile",
+    "created_at": "2026-12-12T18:00:00.000Z"
+  },
+  "check-tg": {
+    "destination_url": "https://dulatedu.com/tools/ru/readiness-check.html",
+    "utm_source": "telegram",
+    "utm_medium": "dm",
+    "utm_campaign": "readiness_check",
+    "utm_term": "",
+    "utm_content": "",
+    "final_url": "https://dulatedu.com/tools/ru/readiness-check.html?utm_source=telegram&utm_medium=dm&utm_campaign=readiness_check",
+    "created_at": "2026-12-12T18:00:00.000Z"
+  },
+  "call-tg": {
+    "destination_url": "https://calendly.com/dulat/consultations",
+    "utm_source": "telegram",
+    "utm_medium": "dm",
+    "utm_campaign": "consultation",
+    "utm_term": "",
+    "utm_content": "",
+    "final_url": "https://calendly.com/dulat/consultations?utm_source=telegram&utm_medium=dm&utm_campaign=consultation",
+    "created_at": "2026-12-12T18:00:00.000Z",
+    "title": "Выбрать время для разговора | Дулат Иржанов",
+    "description": "Первый разговор бесплатный. Выберите удобное время в календаре.",
+    "lang": "ru"
+  },
+  "cases-tg": {
+    "destination_url": "https://dulatedu.com/sim/ru/",
+    "utm_source": "telegram",
+    "utm_medium": "dm",
+    "utm_campaign": "case_library",
+    "utm_term": "",
+    "utm_content": "",
+    "final_url": "https://dulatedu.com/sim/ru/?utm_source=telegram&utm_medium=dm&utm_campaign=case_library",
+    "created_at": "2026-12-12T18:00:00.000Z"
+  },
+  "wa": {
+    "destination_url": "https://dulatedu.com/ru/",
+    "utm_source": "whatsapp",
+    "utm_medium": "bio",
+    "utm_campaign": "profile",
+    "utm_term": "",
+    "utm_content": "",
+    "final_url": "https://dulatedu.com/ru/?utm_source=whatsapp&utm_medium=bio&utm_campaign=profile",
+    "created_at": "2026-12-12T18:00:00.000Z"
+  },
+  "check-wa": {
+    "destination_url": "https://dulatedu.com/tools/ru/readiness-check.html",
+    "utm_source": "whatsapp",
+    "utm_medium": "dm",
+    "utm_campaign": "readiness_check",
+    "utm_term": "",
+    "utm_content": "",
+    "final_url": "https://dulatedu.com/tools/ru/readiness-check.html?utm_source=whatsapp&utm_medium=dm&utm_campaign=readiness_check",
+    "created_at": "2026-12-12T18:00:00.000Z"
+  },
+  "call-wa": {
+    "destination_url": "https://calendly.com/dulat/consultations",
+    "utm_source": "whatsapp",
+    "utm_medium": "dm",
+    "utm_campaign": "consultation",
+    "utm_term": "",
+    "utm_content": "",
+    "final_url": "https://calendly.com/dulat/consultations?utm_source=whatsapp&utm_medium=dm&utm_campaign=consultation",
+    "created_at": "2026-12-12T18:00:00.000Z",
+    "title": "Выбрать время для разговора | Дулат Иржанов",
+    "description": "Первый разговор бесплатный. Выберите удобное время в календаре.",
+    "lang": "ru"
+  },
+  "cases-wa": {
+    "destination_url": "https://dulatedu.com/sim/ru/",
+    "utm_source": "whatsapp",
+    "utm_medium": "dm",
+    "utm_campaign": "case_library",
+    "utm_term": "",
+    "utm_content": "",
+    "final_url": "https://dulatedu.com/sim/ru/?utm_source=whatsapp&utm_medium=dm&utm_campaign=case_library",
+    "created_at": "2026-12-12T18:00:00.000Z"
+  },
+  "mail": {
+    "destination_url": "https://dulatedu.com/ru/",
+    "utm_source": "email",
+    "utm_medium": "signature",
+    "utm_campaign": "profile",
+    "utm_term": "",
+    "utm_content": "",
+    "final_url": "https://dulatedu.com/ru/?utm_source=email&utm_medium=signature&utm_campaign=profile",
+    "created_at": "2026-12-12T18:00:00.000Z"
+  },
+  "call-mail": {
+    "destination_url": "https://calendly.com/dulat/consultations",
+    "utm_source": "email",
+    "utm_medium": "signature",
+    "utm_campaign": "consultation",
+    "utm_term": "",
+    "utm_content": "",
+    "final_url": "https://calendly.com/dulat/consultations?utm_source=email&utm_medium=signature&utm_campaign=consultation",
+    "created_at": "2026-12-12T18:00:00.000Z",
+    "title": "Выбрать время для разговора | Дулат Иржанов",
+    "description": "Первый разговор бесплатный. Выберите удобное время в календаре.",
+    "lang": "ru"
+  },
+  "call-letter": {
+    "destination_url": "https://calendly.com/dulat/consultations",
+    "utm_source": "email",
+    "utm_medium": "outreach",
+    "utm_campaign": "consultation",
+    "utm_term": "",
+    "utm_content": "",
+    "final_url": "https://calendly.com/dulat/consultations?utm_source=email&utm_medium=outreach&utm_campaign=consultation",
+    "created_at": "2026-12-12T18:00:00.000Z",
+    "title": "Выбрать время для разговора | Дулат Иржанов",
+    "description": "Первый разговор бесплатный. Выберите удобное время в календаре.",
+    "lang": "ru"
+  },
+  "qr": {
+    "destination_url": "https://dulatedu.com/ru/",
+    "utm_source": "event",
+    "utm_medium": "qr",
+    "utm_campaign": "profile",
+    "utm_term": "",
+    "utm_content": "",
+    "final_url": "https://dulatedu.com/ru/?utm_source=event&utm_medium=qr&utm_campaign=profile",
+    "created_at": "2026-12-12T18:00:00.000Z"
+  },
+  "check-qr": {
+    "destination_url": "https://dulatedu.com/tools/ru/readiness-check.html",
+    "utm_source": "event",
+    "utm_medium": "qr",
+    "utm_campaign": "readiness_check",
+    "utm_term": "",
+    "utm_content": "",
+    "final_url": "https://dulatedu.com/tools/ru/readiness-check.html?utm_source=event&utm_medium=qr&utm_campaign=readiness_check",
+    "created_at": "2026-12-12T18:00:00.000Z"
+  },
+  "cv": {
+    "destination_url": "https://dulatedu.com/",
+    "utm_source": "expert_network",
+    "utm_medium": "profile",
+    "utm_campaign": "profile",
+    "utm_term": "",
+    "utm_content": "",
+    "final_url": "https://dulatedu.com/?utm_source=expert_network&utm_medium=profile&utm_campaign=profile",
+    "created_at": "2026-12-12T18:00:00.000Z"
   }
 }

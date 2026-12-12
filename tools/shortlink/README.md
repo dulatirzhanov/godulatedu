@@ -30,3 +30,14 @@ node tools/shortlink/build.js --check
 Без `--site-root` заголовки страниц dulatedu.com скачиваются из сети. Для внешних адресов используется общий заголовок. Свой заголовок, описание, картинку или язык экрана можно задать в записи полями `title`, `description`, `image`, `lang` (`ru`, `kk`, `en`).
 
 Имена ссылок различают регистр, допустимы латинские буквы, цифры, `-` и `_`. Нельзя: `index`, `404`, `tools`, `data`, `robots`, `sitemap`, `CNAME`, `README`.
+
+## Схема имен и меток (с 12.12.2026)
+
+Имя ссылки: короткий код канала ведет на главную сайта (`ig`, `li`, `tg`, `wa`, `mail`, `qr`, `cv`).
+Остальные ссылки: `<куда>-<канал>[-<место>]`, где куда = `check` (самопроверка), `cases` (библиотека кейсов), `call` (Calendly, первый разговор).
+
+Метки: `utm_source` = канал (instagram, linkedin, telegram, whatsapp, email, event, expert_network),
+`utm_medium` = место (bio, story, post, dm, profile, featured, signature, outreach, qr),
+`utm_campaign` = цель (profile, readiness_check, case_library, consultation).
+
+Старые ссылки (4-символьные коды) не удаляются: они продолжают работать там, где уже стоят.
