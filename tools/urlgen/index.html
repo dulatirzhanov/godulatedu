@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
+  <meta name="robots" content="noindex, nofollow">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Short Link Builder</title>
   <style>
@@ -62,8 +63,8 @@
       <input id="utm-term" type="text" />
       <label for="utm-content">utm_content (optional)</label>
       <input id="utm-content" type="text" />
-      <label>Slug length</label>
-      <input type="text" value="4" readonly />
+      <label for="custom-slug">Short name (optional)</label>
+      <input id="custom-slug" type="text" autocomplete="off" placeholder="check-ig, or empty for a random 4-letter code" />
       <button id="generate">Generate short link</button>
       <div class="status" id="generate-status"></div>
       <div class="output" id="result" hidden>
@@ -76,6 +77,7 @@
       </div>
     </section>
   </main>
+  <script src="../shortlink/render.js" defer></script>
   <script src="assets/app.js" defer></script>
 </body>
 </html>

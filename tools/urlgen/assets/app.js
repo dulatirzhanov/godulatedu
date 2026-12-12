@@ -25,6 +25,8 @@
   const shortUrlEl = document.getElementById('short-url');
   const finalUrlEl = document.getElementById('final-url');
   const recentLinksEl = document.getElementById('recent-links');
+  const customSlugInput = document.getElementById('custom-slug');
+  const RESERVED_SLUGS = ['index', '404', 'tools', 'data', 'robots', 'sitemap', 'cname', 'readme'];
 
   function decodeBase64(content) {
     const cleaned = content.replace(/\n/g, '');
@@ -165,6 +167,43 @@
     throw new Error('Unable to generate a unique slug after 50 attempts.');
   }
 
+  // Свое имя ссылки (например check-ig) или случайное из 4 знаков.
+  function pickSlug(existing, wanted) {
+    if (!wanted) return generateSlug(existing);
+    const R = window.ShortlinkRender;
+    if (!R.SLUG_RE.test(wanted)) {
+      throw new Error('Short name may use letters, digits, - and _ only.');
+    }
+    const low = wanted.toLowerCase();
+    if (RESERVED_SLUGS.indexOf(low) >= 0) throw new Error(`"${wanted}" is reserved.`);
+    if (Object.keys(existing).some(k => k.toLowerCase() === low)) throw new Error(`"${wanted}" is already taken.`);
+    return wanted;
+  }
+
+  // Своя страница для ссылки: /<slug> отдает код 200, заголовок и картинку для предпросмотра.
+  async function writeLinkPage(config, slug, entry) {
+    const R = window.ShortlinkRender;
+    const templateResponse = await fetch('/tools/shortlink/template.html', { cache: 'no-store' });
+    if (!templateResponse.ok) throw new Error('Unable to load the page template.');
+    const template = await templateResponse.text();
+    let meta = {};
+    if (R.isSiteUrl(entry.destination_url)) {
+      try {
+        const res = await fetch(entry.destination_url, { cache: 'no-store' });
+        if (res.ok) meta = R.readMeta(await res.text());
+        if (meta.isRedirectStub && meta.redirectTo && R.isSiteUrl(meta.redirectTo)) {
+          const res2 = await fetch(meta.redirectTo, { cache: 'no-store' });
+          meta = res2.ok ? R.readMeta(await res2.text()) : {};
+        }
+      } catch (e) {
+        meta = {};
+      }
+    }
+    const html = R.buildPage(template, slug, entry, meta);
+    const existingPage = await ghGet(config, `${slug}.html`);
+    await ghPut(config, `${slug}.html`, html, `add page for short link ${slug}`, existingPage ? existingPage.sha : undefined);
+  }
+
   function ensureHttpUrl(value) {
     return /^https?:\/\//i.test(value);
   }
@@ -239,7 +278,7 @@
         throw new Error('mapping.json is not valid JSON.');
       }
 
-      const slug = generateSlug(mapping);
+      const slug = pickSlug(mapping, customSlugInput ? customSlugInput.value.trim() : '');
       const url = new URL(destination);
       url.searchParams.set('utm_source', utmSource);
       url.searchParams.set('utm_medium', utmMedium);
@@ -288,12 +327,21 @@
 
       await ghPut(config, 'data/links.csv', csvText, `append CSV for ${slug}`, csvSha);
 
+      // Ссылка уже работает через 404.html; страница добавляет код 200 и предпросмотр.
+      let pageNote = '';
+      try {
+        await writeLinkPage(config, slug, mapping[slug]);
+      } catch (pageError) {
+        console.error(pageError);
+        pageNote = ' Page for link preview was not saved: run node tools/shortlink/build.js.';
+      }
+
       const shortUrl = `https://go.dulatedu.com/${slug}`;
       shortUrlEl.textContent = shortUrl;
       shortUrlEl.href = shortUrl;
       finalUrlEl.textContent = finalUrl;
       resultWrapper.hidden = false;
-      setGenerateStatus('Short link created successfully.', false);
+      setGenerateStatus('Short link created successfully.' + pageNote, Boolean(pageNote));
       updateRecentLinks();
     } catch (error) {
       console.error(error);

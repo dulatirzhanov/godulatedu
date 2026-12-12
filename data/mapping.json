@@ -100,13 +100,13 @@
     "created_at": "2025-10-30T18:39:28.646Z"
   },
   "7bCl": {
-    "destination_url": "https://dulatedu.com/services/",
+    "destination_url": "https://dulatedu.com/ru/",
     "utm_source": "mywebsite",
     "utm_medium": "link",
     "utm_campaign": "services",
     "utm_term": "",
     "utm_content": "",
-    "final_url": "https://dulatedu.com/services/?utm_source=mywebsite&utm_medium=link&utm_campaign=services",
+    "final_url": "https://dulatedu.com/ru/?utm_source=mywebsite&utm_medium=link&utm_campaign=services",
     "created_at": "2025-11-01T21:12:38.689Z"
   },
   "euUL": {
@@ -120,13 +120,13 @@
     "created_at": "2025-11-01T22:41:01.082Z"
   },
   "Szx8": {
-    "destination_url": "https://www.linkedin.com/posts/dulat-irzhanov_hqlt-highqualityteaching-leadershipinlearning-activity-7330458432765874177-M3zW,directlink,linkedin,sharingwithcolleagues,,,https://www.linkedin.com/posts/dulat-irzhanov_hqlt-highqualityteaching-leadershipinlearning-activity-7330458432765874177-M3zW",
+    "destination_url": "https://www.linkedin.com/posts/dulat-irzhanov_hqlt-highqualityteaching-leadershipinlearning-activity-7330458432765874177-M3zW",
     "utm_source": "linkedin",
     "utm_medium": "instagram",
     "utm_campaign": "stories2511",
     "utm_term": "",
     "utm_content": "",
-    "final_url": "https://www.linkedin.com/posts/dulat-irzhanov_hqlt-highqualityteaching-leadershipinlearning-activity-7330458432765874177-M3zW,directlink,linkedin,sharingwithcolleagues,,,https://www.linkedin.com/posts/dulat-irzhanov_hqlt-highqualityteaching-leadershipinlearning-activity-7330458432765874177-M3zW?utm_source=linkedin&utm_medium=instagram&utm_campaign=stories2511",
+    "final_url": "https://www.linkedin.com/posts/dulat-irzhanov_hqlt-highqualityteaching-leadershipinlearning-activity-7330458432765874177-M3zW?utm_source=linkedin&utm_medium=instagram&utm_campaign=stories2511",
     "created_at": "2025-11-01T22:57:43.505Z"
   },
   "tS7r": {
@@ -220,33 +220,33 @@
     "created_at": "2026-04-05T16:34:33.979Z"
   },
   "ttFs": {
-    "destination_url": "https://dulatedu.com/services/en/",
+    "destination_url": "https://dulatedu.com/",
     "utm_source": "website",
     "utm_medium": "website",
     "utm_campaign": "request",
     "utm_term": "",
     "utm_content": "",
-    "final_url": "https://dulatedu.com/services/en/?utm_source=website&utm_medium=website&utm_campaign=request",
+    "final_url": "https://dulatedu.com/?utm_source=website&utm_medium=website&utm_campaign=request",
     "created_at": "2026-04-05T22:57:01.306Z"
   },
   "Y6kV": {
-    "destination_url": "https://dulatedu.com/services/kz/",
+    "destination_url": "https://dulatedu.com/kz/",
     "utm_source": "website",
     "utm_medium": "website",
     "utm_campaign": "requestkaz",
     "utm_term": "",
     "utm_content": "",
-    "final_url": "https://dulatedu.com/services/kz/?utm_source=website&utm_medium=website&utm_campaign=requestkaz",
+    "final_url": "https://dulatedu.com/kz/?utm_source=website&utm_medium=website&utm_campaign=requestkaz",
     "created_at": "2026-04-05T22:58:19.282Z"
   },
   "yU0v": {
-    "destination_url": "https://dulatedu.com/services/",
+    "destination_url": "https://dulatedu.com/ru/",
     "utm_source": "instagram",
     "utm_medium": "bio",
     "utm_campaign": "pb",
     "utm_term": "",
     "utm_content": "",
-    "final_url": "https://dulatedu.com/services/?utm_source=instagram&utm_medium=bio&utm_campaign=pb",
+    "final_url": "https://dulatedu.com/ru/?utm_source=instagram&utm_medium=bio&utm_campaign=pb",
     "created_at": "2026-06-09T19:06:06.537Z"
   },
   "SfHR": {
@@ -278,5 +278,85 @@
     "utm_content": "",
     "final_url": "https://dulatedu.com/sim/?utm_source=website&utm_medium=whatsapp&utm_campaign=casemanagement",
     "created_at": "2026-06-28T15:45:36.956Z"
+  },
+  "check": {
+    "destination_url": "https://dulatedu.com/tools/ru/readiness-check.html",
+    "utm_source": "go",
+    "utm_medium": "link",
+    "utm_campaign": "readiness_check",
+    "utm_term": "",
+    "utm_content": "",
+    "final_url": "https://dulatedu.com/tools/ru/readiness-check.html?utm_source=go&utm_medium=link&utm_campaign=readiness_check",
+    "created_at": "2026-12-12T17:00:00.000Z"
+  },
+  "check-kz": {
+    "destination_url": "https://dulatedu.com/tools/kz/readiness-check.html",
+    "utm_source": "go",
+    "utm_medium": "link",
+    "utm_campaign": "readiness_check",
+    "utm_term": "",
+    "utm_content": "",
+    "final_url": "https://dulatedu.com/tools/kz/readiness-check.html?utm_source=go&utm_medium=link&utm_campaign=readiness_check",
+    "created_at": "2026-12-12T17:00:00.000Z"
+  },
+  "check-en": {
+    "destination_url": "https://dulatedu.com/tools/en/readiness-check.html",
+    "utm_source": "go",
+    "utm_medium": "link",
+    "utm_campaign": "readiness_check",
+    "utm_term": "",
+    "utm_content": "",
+    "final_url": "https://dulatedu.com/tools/en/readiness-check.html?utm_source=go&utm_medium=link&utm_campaign=readiness_check",
+    "created_at": "2026-12-12T17:00:00.000Z"
+  },
+  "check-ig": {
+    "destination_url": "https://dulatedu.com/tools/kz/readiness-check.html",
+    "utm_source": "instagram",
+    "utm_medium": "bio",
+    "utm_campaign": "readiness_check",
+    "utm_term": "",
+    "utm_content": "",
+    "final_url": "https://dulatedu.com/tools/kz/readiness-check.html?utm_source=instagram&utm_medium=bio&utm_campaign=readiness_check",
+    "created_at": "2026-12-12T17:00:00.000Z"
+  },
+  "check-li": {
+    "destination_url": "https://dulatedu.com/tools/en/readiness-check.html",
+    "utm_source": "linkedin",
+    "utm_medium": "featured",
+    "utm_campaign": "readiness_check",
+    "utm_term": "",
+    "utm_content": "",
+    "final_url": "https://dulatedu.com/tools/en/readiness-check.html?utm_source=linkedin&utm_medium=featured&utm_campaign=readiness_check",
+    "created_at": "2026-12-12T17:00:00.000Z"
+  },
+  "check-mail": {
+    "destination_url": "https://dulatedu.com/tools/ru/readiness-check.html",
+    "utm_source": "email",
+    "utm_medium": "signature",
+    "utm_campaign": "readiness_check",
+    "utm_term": "",
+    "utm_content": "",
+    "final_url": "https://dulatedu.com/tools/ru/readiness-check.html?utm_source=email&utm_medium=signature&utm_campaign=readiness_check",
+    "created_at": "2026-12-12T17:00:00.000Z"
+  },
+  "check-letter": {
+    "destination_url": "https://dulatedu.com/tools/ru/readiness-check.html",
+    "utm_source": "email",
+    "utm_medium": "outreach",
+    "utm_campaign": "readiness_check",
+    "utm_term": "",
+    "utm_content": "",
+    "final_url": "https://dulatedu.com/tools/ru/readiness-check.html?utm_source=email&utm_medium=outreach&utm_campaign=readiness_check",
+    "created_at": "2026-12-12T17:00:00.000Z"
+  },
+  "check-letter-kz": {
+    "destination_url": "https://dulatedu.com/tools/kz/readiness-check.html",
+    "utm_source": "email",
+    "utm_medium": "outreach",
+    "utm_campaign": "readiness_check",
+    "utm_term": "",
+    "utm_content": "",
+    "final_url": "https://dulatedu.com/tools/kz/readiness-check.html?utm_source=email&utm_medium=outreach&utm_campaign=readiness_check",
+    "created_at": "2026-12-12T17:00:00.000Z"
   }
 }
