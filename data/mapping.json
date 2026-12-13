@@ -616,5 +616,18 @@
     "utm_content": "",
     "final_url": "https://dulatedu.com/tools/ru/readiness-check.html?utm_source=facebook&utm_medium=profile&utm_campaign=readiness_check",
     "created_at": "2026-12-13T04:10:00.000Z"
+  },
+  "price3": {
+    "destination_url": "https://dulatedu.com/ru/price-3/",
+    "utm_source": "email",
+    "utm_medium": "direct",
+    "utm_campaign": "price3",
+    "utm_term": "",
+    "utm_content": "",
+    "final_url": "https://dulatedu.com/ru/price-3/?utm_source=email&utm_medium=direct&utm_campaign=price3",
+    "created_at": "2026-12-13T15:14:14.591Z",
+    "title": "Цены для первых трёх школ | Дулат Иржанов",
+    "description": "Страница по паролю. Пароль я отправляю лично.",
+    "lang": "ru"
   }
 }
