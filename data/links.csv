@@ -57,3 +57,5 @@ timestamp,slug,destination_base,utm_source,utm_medium,utm_campaign,utm_term,utm_
 2026-12-12T18:00:00.000Z,qr,https://dulatedu.com/ru/,event,qr,profile,,,https://dulatedu.com/ru/?utm_source=event&utm_medium=qr&utm_campaign=profile
 2026-12-12T18:00:00.000Z,check-qr,https://dulatedu.com/tools/ru/readiness-check.html,event,qr,readiness_check,,,https://dulatedu.com/tools/ru/readiness-check.html?utm_source=event&utm_medium=qr&utm_campaign=readiness_check
 2026-12-12T18:00:00.000Z,cv,https://dulatedu.com/,expert_network,profile,profile,,,https://dulatedu.com/?utm_source=expert_network&utm_medium=profile&utm_campaign=profile
+2026-12-13T04:10:00.000Z,fb,https://dulatedu.com/ru/,facebook,profile,profile,,,https://dulatedu.com/ru/?utm_source=facebook&utm_medium=profile&utm_campaign=profile
+2026-12-13T04:10:00.000Z,check-fb,https://dulatedu.com/tools/ru/readiness-check.html,facebook,profile,readiness_check,,,https://dulatedu.com/tools/ru/readiness-check.html?utm_source=facebook&utm_medium=profile&utm_campaign=readiness_check

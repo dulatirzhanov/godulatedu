@@ -596,5 +596,25 @@
     "utm_content": "",
     "final_url": "https://dulatedu.com/?utm_source=expert_network&utm_medium=profile&utm_campaign=profile",
     "created_at": "2026-12-12T18:00:00.000Z"
+  },
+  "fb": {
+    "destination_url": "https://dulatedu.com/ru/",
+    "utm_source": "facebook",
+    "utm_medium": "profile",
+    "utm_campaign": "profile",
+    "utm_term": "",
+    "utm_content": "",
+    "final_url": "https://dulatedu.com/ru/?utm_source=facebook&utm_medium=profile&utm_campaign=profile",
+    "created_at": "2026-12-13T04:10:00.000Z"
+  },
+  "check-fb": {
+    "destination_url": "https://dulatedu.com/tools/ru/readiness-check.html",
+    "utm_source": "facebook",
+    "utm_medium": "profile",
+    "utm_campaign": "readiness_check",
+    "utm_term": "",
+    "utm_content": "",
+    "final_url": "https://dulatedu.com/tools/ru/readiness-check.html?utm_source=facebook&utm_medium=profile&utm_campaign=readiness_check",
+    "created_at": "2026-12-13T04:10:00.000Z"
   }
 }
