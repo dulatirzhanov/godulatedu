@@ -629,5 +629,18 @@
     "title": "Цены на услуги | Дулат Иржанов",
     "description": "Страница по паролю. Пароль я отправляю лично.",
     "lang": "ru"
+  },
+  "price": {
+    "destination_url": "https://dulatedu.com/ru/price/",
+    "utm_source": "email",
+    "utm_medium": "direct",
+    "utm_campaign": "price",
+    "utm_term": "",
+    "utm_content": "",
+    "final_url": "https://dulatedu.com/ru/price/?utm_source=email&utm_medium=direct&utm_campaign=price",
+    "created_at": "2026-12-21T00:32:49.520Z",
+    "title": "Цены на услуги | Дулат Иржанов",
+    "description": "Страница по паролю. Пароль я отправляю лично.",
+    "lang": "ru"
   }
 }
